@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=ru.template.SensorMonitor
+Exec=/usr/bin/ru.template.SensorMonitor
+Name=SensorMonitor
+Name[ru]=Мониторинг датчиков
+
+[X-Application]
+Permissions=
+OrganizationName=ru.template
+ApplicationName=SensorMonitor
+ExecDBus=/usr/bin/ru.template.SensorMonitor
